@@ -1,0 +1,45 @@
+PROMPT: CREATE A COMPLETE PROFESSIONAL DATA ANALYST PORTFOLIO WEBSITE
+
+Create a complete, polished, responsive personal portfolio website for the person whose details I provide below. Return the full working project files, not just snippets.
+
+PERSONAL DETAILS
+- Full name: [YOUR FULL NAME]
+- Professional headline / target role: [e.g. Data Analyst | BI Analyst]
+- Location: [City, State, Country]
+- Email: [Email]
+- Phone: [Phone]
+- LinkedIn URL: [LinkedIn URL]
+- GitHub URL: [GitHub URL]
+
+TECHNICAL SKILLS
+[List tools and skills, such as Power BI, DAX, Power Query, Excel, SQL, Python, HTML, CSS and automation.]
+
+PROJECTS
+For each project, use only the facts I provide. Do not invent results, accuracy scores, clients, users, business impact or completed features.
+1. [Project name, problem, approach, tools, verified outcome, repository URL]
+2. [Project name, problem, approach, tools, verified outcome, repository URL]
+3. [Project name, problem, approach, tools, verified outcome, repository URL]
+4. [Project name, problem, approach, tools, verified outcome, repository URL]
+
+DESIGN AND DEVELOPMENT REQUIREMENTS
+1. Build a professional, modern, clean portfolio suitable for job applications.
+2. Use semantic HTML5 and internal CSS. Avoid unnecessary frameworks and external dependencies.
+3. Make the layout responsive for desktop, tablet and mobile.
+4. Include a navigation bar with About, Projects, Skills and Contact links.
+5. Create a strong hero section with the person's name, role, concise introduction, and clear action links.
+6. Include a profile image using `<img src="profile_photo.jpg">`. Style it with a fixed responsive size, circular crop, `object-fit: cover` and suitable `object-position`. Do not generate or fabricate a person's face. Include a clearly identified placeholder file if no real photo is supplied.
+7. Write a strong Professional Summary in natural, specific, credible language. Avoid generic claims and unsupported experience.
+8. Create detailed project cards. For each project explain the context/problem, work or approach, tools used, and verified outcome/value. Do not present a concept or demo as a production deployment.
+9. Add a clean technical skills section and a contact section.
+10. Use accessible colour contrast, readable typography, consistent spacing, hover states and meaningful image alt text.
+11. Ensure all navigation anchors work and all HTML is valid. Do not use malformed Markdown links inside HTML attributes.
+12. Use placeholders for missing personal information rather than inventing details.
+
+OUTPUT FILES
+Provide a ZIP archive named `portfolios1-[name].zip` containing:
+- `index.html`
+- `profile_photo.jpg` (only a placeholder if I have not supplied a real photo)
+- `README.md` with local preview, customisation and GitHub Pages deployment instructions
+- `prompt.txt` containing this reusable prompt
+
+Before packaging, check that the HTML references the exact photo filename, all files are in the same project folder, and the ZIP contains every requested file. Return a download link to the ZIP and briefly explain which demo fields I must replace.
